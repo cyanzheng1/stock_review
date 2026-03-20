@@ -1,0 +1,4 @@
+pandas>=1.5.0
+openpyxl>=3.0.0
+streamlit>=1.28.0  # Web界面
+plotly>=5.18.0     # 图表可视化
