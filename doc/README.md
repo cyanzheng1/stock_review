@@ -50,7 +50,7 @@ python main.py
 
 ### 2. 命令行模式
 
-streamlit run /Users/joyfulzheng/PycharmProjects/stock_review/app.py
+streamlit run ./app.py
 
 
 ```bash
